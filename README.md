@@ -1,3 +1,7 @@
+> **This repository is archived.** The project was unified into [saeb-2021-school-efficiency](https://github.com/franciscojcardoso/saeb-2021-school-efficiency), with cleaned notebooks, reduced data and bilingual documentation. Please use the new repository.
+>
+> **Este repositório está arquivado.** O projeto foi unificado em [saeb-2021-school-efficiency](https://github.com/franciscojcardoso/saeb-2021-school-efficiency), com notebooks limpos, dados reduzidos e documentação bilíngue. Use o repositório novo.
+
 # 📘 Analysis of SAEB 2021 Microdata
 
 This repository contains the files and code used in the paper titled **Analysis of SAEB 2021 Microdata**. The study aims to explore and interpret educational data using statistical and machine learning techniques.
@@ -22,4 +26,3 @@ The study aims to investigate SAEB 2021 microdata, identifying patterns and insi
 3. **Applying DEA (Data Envelopment Analysis)** → Using Data Envelopment Analysis to measure the efficiency of schools and teachers based on various variables.
 4. **Parallel Processing** → Implementing parallel executions to accelerate efficiency calculations in the analyzed units.
 5. **Results Interpretation** → Extracting obtained insights, identifying patterns, and discussing educational policies based on findings.
-
